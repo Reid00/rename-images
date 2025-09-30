@@ -1,4 +1,4 @@
-# rename-images-cli
+# Rename-images-cli
 This is command line tool for renaming images in a folder.
 
 ```rust
@@ -32,7 +32,7 @@ Options:
 # Supported Extensions
 ["jpg", "jpeg", "png", "gif", "bmp", "webp", "tiff", "svg"];
 
-# example
+# Example
 ## rename with `test` prefix
 ```sh
 PS C:\Personal\Rust\rename-images> cargo run -- rename -d C:\Personal\images -p test
@@ -60,6 +60,7 @@ rename: "ex_f4930e48a68aaeafde3f673d358c2c10.png" -> "test_5df0c5ca12e13d371bfce
 rename completed
 ```
 ## rename with sequential number
+```sh
 PS C:\Personal\Rust\rename-images> cargo run -- rename -d C:\Personal\images -p test -s
     Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.56s
      Running `target\debug\rename-images.exe rename -d C:\Personal\images -p test -s`
@@ -83,3 +84,4 @@ rename: "test_d84b425c57b20b794a9d1c1fb2879b95.png" -> "test_3.png"
 rename: "test_ea580e4d3becfb5a6e678964afc499d3.jpg" -> "test_4.jpg"
 rename: "test_5df0c5ca12e13d371bfce22881cb1619.png" -> "test_5.png"
 rename completed
+```
